@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2021 Ford F-150 King Ranch for Sale | Blue Ridge, GA</title>
+  <meta name="description" content="2021 Ford F-150 King Ranch SuperCrew for sale in Blue Ridge, GA. 35,800 miles, PowerBoost Hybrid, camper shell, bed slider, ceramic coating, two key fobs.">
+  <style>
+    :root {
+      --brown:#3b2417;
+      --tan:#c9a56a;
+      --cream:#fbf6ed;
+      --dark:#111;
+      --muted:#666;
+      --card:#ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      color:var(--dark);
+      background:var(--cream);
+      line-height:1.5;
+    }
+    .hero {
+      min-height:78vh;
+      background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.25)),url('images/king-ranch-1.jpg') center/cover no-repeat;
+      color:white;
+      display:flex;
+      align-items:center;
+      padding:48px 7vw;
+    }
+    .hero-inner { max-width:760px; }
+    .eyebrow {
+      color:var(--tan);
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-size:.9rem;
+    }
+    h1 {
+      font-size:clamp(2.6rem,7vw,5.5rem);
+      line-height:.95;
+      margin:10px 0 18px;
+    }
+    .lead { font-size:clamp(1.1rem,2vw,1.45rem); max-width:650px; }
+    .price {
+      display:inline-block;
+      margin-top:24px;
+      padding:14px 22px;
+      border:2px solid var(--tan);
+      border-radius:999px;
+      font-size:1.7rem;
+      font-weight:900;
+      background:rgba(0,0,0,.35);
+    }
+    .wrap { max-width:1180px; margin:0 auto; padding:46px 22px; }
+    .top-grid {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px;
+      margin-top:-72px;
+      position:relative;
+      z-index:2;
+    }
+    .stat {
+      background:var(--card);
+      border-radius:20px;
+      padding:22px;
+      box-shadow:0 12px 30px rgba(0,0,0,.16);
+      border-top:5px solid var(--tan);
+    }
+    .stat b { display:block; font-size:1.45rem; color:var(--brown); }
+    .stat span { color:var(--muted); font-size:.95rem; }
+    section { margin-top:34px; }
+    h2 { font-size:2rem; color:var(--brown); margin-bottom:14px; }
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+    .card {
+      background:white;
+      border-radius:22px;
+      padding:24px;
+      box-shadow:0 8px 22px rgba(0,0,0,.08);
+    }
+    .card h3 { margin-top:0; color:var(--brown); }
+    ul { padding-left:20px; margin-bottom:0; }
+    li { margin-bottom:8px; }
+    .description {
+      background:white;
+      border-radius:24px;
+      padding:32px;
+      box-shadow:0 8px 22px rgba(0,0,0,.08);
+      font-size:1.08rem;
+    }
+
+    .gallery-controls {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      margin-bottom:16px;
+      flex-wrap:wrap;
+    }
+    .gallery-note { color:var(--muted); margin:0; }
+    .gallery {
+      columns:3 280px;
+      column-gap:16px;
+    }
+    .gallery-item {
+      width:100%;
+      margin:0 0 16px;
+      padding:0;
+      border:0;
+      background:transparent;
+      cursor:pointer;
+      display:block;
+      break-inside:avoid;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 8px 20px rgba(0,0,0,.14);
+    }
+    .gallery-item img {
+      width:100%;
+      height:auto;
+      display:block;
+      transition:transform .25s ease, filter .25s ease;
+    }
+    .gallery-item:hover img {
+      transform:scale(1.035);
+      filter:brightness(1.04);
+    }
+
+    .lightbox {
+      display:none;
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,.92);
+      z-index:999;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .lightbox.open { display:flex; }
+    .lightbox img {
+      max-width:92vw;
+      max-height:86vh;
+      border-radius:14px;
+      box-shadow:0 20px 60px rgba(0,0,0,.5);
+    }
+    .lightbox button {
+      position:absolute;
+      border:0;
+      color:white;
+      background:rgba(255,255,255,.14);
+      border-radius:999px;
+      cursor:pointer;
+      font-size:30px;
+      width:52px;
+      height:52px;
+    }
+    .close { top:22px; right:22px; }
+    .prev { left:22px; top:50%; transform:translateY(-50%); }
+    .next { right:22px; top:50%; transform:translateY(-50%); }
+    .counter {
+      position:absolute;
+      bottom:20px;
+      left:50%;
+      transform:translateX(-50%);
+      color:white;
+      background:rgba(255,255,255,.14);
+      border-radius:999px;
+      padding:8px 14px;
+      font-weight:700;
+    }
+
+    .cta {
+      background:linear-gradient(135deg,var(--brown),#1e120c);
+      color:white;
+      border-radius:26px;
+      padding:34px;
+      text-align:center;
+      margin-top:38px;
+    }
+    .cta h2 { color:white; margin-top:0; }
+    .contact { font-size:1.6rem; font-weight:900; color:var(--tan); }
+    .fineprint { color:#ddd; font-size:.95rem; margin-top:18px; }
+    footer { text-align:center; color:var(--muted); padding:20px 0 46px; font-size:.9rem; }
+
+    @media(max-width:850px) {
+      .top-grid,.cards { grid-template-columns:1fr; }
+      .hero { min-height:70vh; }
+      .lightbox button { width:44px; height:44px; font-size:24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Private Sale • Blue Ridge, Georgia</div>
+    <h1>2021 Ford F-150 King Ranch</h1>
+    <p class="lead">Super clean King Ranch SuperCrew with only 35,800 miles, PowerBoost Hybrid, premium camper shell, slide-out bed tray, recent ceramic coating, and two working key fobs.</p>
+    <div class="price">$43,900 Asking Price</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="top-grid">
+    <div class="stat"><b>35,800</b><span>Miles</span></div>
+    <div class="stat"><b>PowerBoost</b><span>3.5L Full Hybrid V6</span></div>
+    <div class="stat"><b>$5,600+</b><span>Recent Extras & Upgrades</span></div>
+    <div class="stat"><b>2 Key Fobs</b><span>Included</span></div>
+  </div>
+
+  <section class="description">
+    <h2>About This Truck</h2>
+    <p>This 2021 Ford F-150 King Ranch is a premium, low-mileage truck that has been exceptionally cared for. It includes a premium camper shell, heavy-duty slide-out bed tray system, and a recently applied professional ceramic coating. The truck presents beautifully inside and out, with King Ranch leather, premium interior trim, modern technology, and a comfortable SuperCrew layout.</p>
+    <p>Located in Blue Ridge, Georgia and offered by private seller.</p>
+  </section>
+
+  <section>
+    <h2>Key Features</h2>
+    <div class="cards">
+      <div class="card"><h3>Specs</h3><ul><li>2021 Ford F-150 King Ranch SuperCrew</li><li>VIN: 1FTFW1CD6MFB12009</li><li>2WD configuration</li><li>3.5L PowerBoost Full Hybrid V6</li><li>Electronic 10-speed automatic transmission</li><li>5.5-foot bed</li></ul></div>
+      <div class="card"><h3>Highlights</h3><ul><li>Only 35,800 miles</li><li>Premium camper shell included</li><li>Heavy-duty slide-out bed tray included</li><li>Recent ceramic coating — $1,600 value</li><li>Two working key fobs</li><li>Very clean and well maintained</li></ul></div>
+      <div class="card"><h3>Interior</h3><ul><li>King Ranch leather seating</li><li>Heated and ventilated front seats</li><li>Massaging front seats</li><li>Spacious rear seating</li><li>Premium wood grain trim</li><li>Dual-zone climate control</li></ul></div>
+      <div class="card"><h3>Technology</h3><ul><li>SYNC 4 touchscreen system</li><li>Apple CarPlay and Android Auto</li><li>Digital instrument cluster</li><li>Navigation system</li><li>Premium B&O audio system</li><li>Zone lighting</li></ul></div>
+      <div class="card"><h3>Safety</h3><ul><li>Blind Spot Information System</li><li>Pre-Collision Assist with Automatic Emergency Braking</li><li>Lane Keeping System</li><li>Rear view camera</li><li>Rear parking sensors</li><li>Tire pressure monitoring system</li></ul></div>
+      <div class="card"><h3>Exterior & Utility</h3><ul><li>King Ranch exterior styling</li><li>Chrome exterior accents</li><li>LED headlights and tail lamps</li><li>Power folding mirrors</li><li>Spray-in bedliner</li><li>Camper shell and bed slider</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="gallery-controls">
+      <h2>Photo Gallery</h2>
+      <p class="gallery-note">Click any photo to enlarge. Use arrows or keyboard keys to move through the gallery.</p>
+    </div>
+    <div class="gallery">
+      <button class="gallery-item" onclick="openLightbox(0)" aria-label="Open photo 1">
+          <img src="images/king-ranch-1.jpg" alt="2021 Ford F-150 King Ranch photo 1" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(1)" aria-label="Open photo 2">
+          <img src="images/king-ranch-2.jpg" alt="2021 Ford F-150 King Ranch photo 2" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(2)" aria-label="Open photo 3">
+          <img src="images/king-ranch-3.jpg" alt="2021 Ford F-150 King Ranch photo 3" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(3)" aria-label="Open photo 4">
+          <img src="images/king-ranch-4.jpg" alt="2021 Ford F-150 King Ranch photo 4" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(4)" aria-label="Open photo 5">
+          <img src="images/king-ranch-5.jpg" alt="2021 Ford F-150 King Ranch photo 5" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(5)" aria-label="Open photo 6">
+          <img src="images/king-ranch-6.jpg" alt="2021 Ford F-150 King Ranch photo 6" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(6)" aria-label="Open photo 7">
+          <img src="images/king-ranch-7.jpg" alt="2021 Ford F-150 King Ranch photo 7" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(7)" aria-label="Open photo 8">
+          <img src="images/king-ranch-8.jpg" alt="2021 Ford F-150 King Ranch photo 8" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(8)" aria-label="Open photo 9">
+          <img src="images/king-ranch-9.jpg" alt="2021 Ford F-150 King Ranch photo 9" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(9)" aria-label="Open photo 10">
+          <img src="images/king-ranch-10.jpg" alt="2021 Ford F-150 King Ranch photo 10" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(10)" aria-label="Open photo 11">
+          <img src="images/king-ranch-11.jpg" alt="2021 Ford F-150 King Ranch photo 11" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(11)" aria-label="Open photo 12">
+          <img src="images/king-ranch-12.jpg" alt="2021 Ford F-150 King Ranch photo 12" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(12)" aria-label="Open photo 13">
+          <img src="images/king-ranch-13.jpg" alt="2021 Ford F-150 King Ranch photo 13" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(13)" aria-label="Open photo 14">
+          <img src="images/king-ranch-14.jpg" alt="2021 Ford F-150 King Ranch photo 14" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(14)" aria-label="Open photo 15">
+          <img src="images/king-ranch-15.jpg" alt="2021 Ford F-150 King Ranch photo 15" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(15)" aria-label="Open photo 16">
+          <img src="images/king-ranch-16.jpg" alt="2021 Ford F-150 King Ranch photo 16" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(16)" aria-label="Open photo 17">
+          <img src="images/king-ranch-17.jpg" alt="2021 Ford F-150 King Ranch photo 17" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(17)" aria-label="Open photo 18">
+          <img src="images/king-ranch-18.jpg" alt="2021 Ford F-150 King Ranch photo 18" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(18)" aria-label="Open photo 19">
+          <img src="images/king-ranch-19.jpg" alt="2021 Ford F-150 King Ranch photo 19" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(19)" aria-label="Open photo 20">
+          <img src="images/king-ranch-20.jpg" alt="2021 Ford F-150 King Ranch photo 20" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(20)" aria-label="Open photo 21">
+          <img src="images/king-ranch-21.jpg" alt="2021 Ford F-150 King Ranch photo 21" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(21)" aria-label="Open photo 22">
+          <img src="images/king-ranch-22.jpg" alt="2021 Ford F-150 King Ranch photo 22" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(22)" aria-label="Open photo 23">
+          <img src="images/king-ranch-23.jpg" alt="2021 Ford F-150 King Ranch photo 23" loading="lazy">
+        </button>
+<button class="gallery-item" onclick="openLightbox(23)" aria-label="Open photo 24">
+          <img src="images/king-ranch-24.jpg" alt="2021 Ford F-150 King Ranch photo 24" loading="lazy">
+        </button>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Interested in This King Ranch?</h2>
+    <p class="contact">Call or Text: 239-560-0994</p>
+    <p class="fineprint">Private sale in Blue Ridge, Georgia. Buyer should verify all equipment, condition, and vehicle history.</p>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="close" onclick="closeLightbox(event)" aria-label="Close">×</button>
+  <button class="prev" onclick="movePhoto(-1, event)" aria-label="Previous photo">‹</button>
+  <img id="lightboxImage" src="" alt="Expanded truck photo">
+  <button class="next" onclick="movePhoto(1, event)" aria-label="Next photo">›</button>
+  <div class="counter" id="counter"></div>
+</div>
+
+<footer>
+  2021 Ford F-150 King Ranch • VIN 1FTFW1CD6MFB12009
+</footer>
+
+<script>
+  const photos = [
+    "images/king-ranch-1.jpg",
+"images/king-ranch-2.jpg",
+"images/king-ranch-3.jpg",
+"images/king-ranch-4.jpg",
+"images/king-ranch-5.jpg",
+"images/king-ranch-6.jpg",
+"images/king-ranch-7.jpg",
+"images/king-ranch-8.jpg",
+"images/king-ranch-9.jpg",
+"images/king-ranch-10.jpg",
+"images/king-ranch-11.jpg",
+"images/king-ranch-12.jpg",
+"images/king-ranch-13.jpg",
+"images/king-ranch-14.jpg",
+"images/king-ranch-15.jpg",
+"images/king-ranch-16.jpg",
+"images/king-ranch-17.jpg",
+"images/king-ranch-18.jpg",
+"images/king-ranch-19.jpg",
+"images/king-ranch-20.jpg",
+"images/king-ranch-21.jpg",
+"images/king-ranch-22.jpg",
+"images/king-ranch-23.jpg",
+"images/king-ranch-24.jpg"
+  ];
+  let currentPhoto = 0;
+
+  function openLightbox(index) {
+    currentPhoto = index;
+    updateLightbox();
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function updateLightbox() {
+    document.getElementById('lightboxImage').src = photos[currentPhoto];
+    document.getElementById('counter').textContent = (currentPhoto + 1) + ' / ' + photos.length;
+  }
+
+  function movePhoto(direction, event) {
+    if (event) event.stopPropagation();
+    currentPhoto = (currentPhoto + direction + photos.length) % photos.length;
+    updateLightbox();
+  }
+
+  function closeLightbox(event) {
+    if (event.target.id === 'lightbox' || event.target.className === 'close') {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+
+  document.addEventListener('keydown', function(event) {
+    const lightbox = document.getElementById('lightbox');
+    if (!lightbox.classList.contains('open')) return;
+    if (event.key === 'Escape') {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    if (event.key === 'ArrowRight') movePhoto(1);
+    if (event.key === 'ArrowLeft') movePhoto(-1);
+  });
+</script>
+
+</body>
+</html>
